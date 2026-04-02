@@ -1,0 +1,7 @@
+node_modules/
+.env
+# 旧バージョンのPDF（最新版のみ管理）
+kintone案件管理アプリ_マニュアル.pdf
+kintone案件管理アプリ_マニュアル_v2.pdf
+kintone案件管理アプリ_マニュアル_v3.pdf
+kintone案件管理アプリ_マニュアル_v4.pdf
